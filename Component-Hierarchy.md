@@ -1,5 +1,6 @@
 # General 
 * App
     * NavBar
-    * MainPage
+    * Featured Stories
+    * Top Songs
     * Footer
