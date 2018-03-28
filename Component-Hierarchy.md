@@ -3,4 +3,5 @@
     * NavBar
     * Featured Stories
     * Top Songs
+    * Video Series
     * Footer
