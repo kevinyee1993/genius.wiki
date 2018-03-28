@@ -1,6 +1,6 @@
 Welcome to the genius wiki!
 
-#Genius Proposal
+# Genius Proposal
 
 [Genius Heroku]()
 
