@@ -10,3 +10,7 @@
 # Session Form 
 * SessionFormContainer
     * SessionForm
+
+# User Profile Page
+* NavBar
+* Background profile picture section
