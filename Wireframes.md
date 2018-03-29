@@ -6,7 +6,7 @@ https://imgur.com/mmgl9pz
 
 
 * Session Page 
-![](https://imgur.com/VROS2rh)
+![](https://i.imgur.com/VROS2rh.png)
 https://imgur.com/VROS2rh
 
 
