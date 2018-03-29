@@ -1,5 +1,4 @@
-TODO: Get the top line into the box 
-
+```Javascript
 {
   entities: {
     users: {
@@ -71,3 +70,4 @@ TODO: Get the top line into the box
     }
   }
 }
+```
