@@ -6,19 +6,17 @@ wireframes here
 
 * Session Page 
 ![](https://i.imgur.com/VROS2rh.png)
-https://imgur.com/VROS2rh
+
 
 
 * User Profile Page
-![](https://imgur.com/zAeLnom)
-https://imgur.com/zAeLnom
+![](https://i.imgur.com/zAeLnom.png)
 
 
 * Search Bar
-![](https://imgur.com/r64xDXO)
-https://imgur.com/r64xDXO
+![](https://i.imgur.com/r64xDXO.png)
+
 
 
 * Lyrics Page
-![](https://imgur.com/LlIeljK)
-https://imgur.com/LlIeljK
+![](https://i.imgur.com/LlIeljK.png)
