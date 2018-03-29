@@ -1,8 +1,7 @@
 wireframes here
 
 * Main Page
-![](https://imgur.com/mmgl9pz)
-https://imgur.com/mmgl9pz
+![](https://i.imgur.com/mmgl9pz.png)
 
 
 * Session Page 
