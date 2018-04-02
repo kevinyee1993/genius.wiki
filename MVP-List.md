@@ -6,15 +6,20 @@ Smartypants is a Genius clone which allows users to break down the hidden meanin
 * Allows users to sign in, sign out, or sign up
 * Has a demo login 
 * Has protected routes 
+* Adequate styling
+* Smooth, bug free navigation
+* Seeded with info to demonstrate this feature
 
 ### 2. Heroku (0.5 days)
 
 ### 3. Production README (0.5 days)
 
 ### 4. Tracks (2 days)
-* Allows users to add tracks to the database
+* Allows users to add tracks to the site for others to annotate
 * Tracks must have a profile picture/lyrics
 * Tracks may have an audio player for that song
+* User who uploaded may delete the track
+* User who uploaded may edit the lyrics
 
 ### 5. Annotations (2 days)
 * Users can add annotation to songs
