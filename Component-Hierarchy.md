@@ -31,12 +31,12 @@
     * Annotation sidebar
 
 # Annotation Form 
-    * AnnotationFormContainer 
-        * AnnotationForm
+* AnnotationFormContainer 
+    * AnnotationForm
 
 # Comment Form
-    * CommentFormContainer
-        * CommentForm
+* CommentFormContainer
+    * CommentForm
 
 # Search Screen
 * Search results 
