@@ -3,12 +3,11 @@
 * /signup
 * /users/:userId - user profile
 * /annotations/new - create an annotation
-* /annotations/show
-* /annotations/annotationId/edit
+* /annotations/show - shows a single annotation
+* /annotations/annotationId/edit - allows a single annotation to be edited
 * /comments/new - create a new comment
-* /comments/show
-* /comments/:commentId/edit
-
+* /comments/show - shows a single comment
+* /comments/:commentId/edit - allows a single comment to be edited
 
 
 # API Endpoints
@@ -17,19 +16,22 @@
 * POST /api/users - sign up
 
 ### annotations
-* GET /api/annotations
-* GET /api/annotations/:id
-* POST /api/annotations
-* PATCH /api/annotations/:id
-* DELETE /api/annotations/:id
+* GET /api/annotations - returns all annotations 
+* GET /api/annotations/:id - returns a specific annotation
+* POST /api/annotations - adds an annotation to a track
+* PATCH /api/annotations/:id - updates an annotation
+* DELETE /api/annotations/:id - deletes an annotation
 
 ### comments
-* GET /api/comments
-* GET /api/comments/:id
-* POST /api/comments
-* PATCH /api/comments/:id
-* DELETE /api/comments/:id
+* GET /api/comments - returns all comments
+* GET /api/comments/:id - returns a specific comment
+* POST /api/comments - adds comment to either a track or an annotation
+* PATCH /api/comments/:id - updates a comment
+* DELETE /api/comments/:id - deletes a comment
 
-### likes
-* POST /api/likes
-* DELETE /api/likes
+### upvotes
+* POST /api/upvotes - adds an upvote to a comment or annotation
+* DELETE /api/upvotes - removes an upvote
+
+# HTML
+* GET /StaticPagesController#root
