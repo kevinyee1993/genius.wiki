@@ -23,14 +23,14 @@ Smartypants is a Genius clone which allows users to break down the hidden meanin
 
 ### 5. Annotations (2 days)
 * Users can add annotation to songs
-* Annotations can be upvoted/downvoted/commented on
+* Annotations can be upvoted/commented on
 * Annotations must have text descriptions but may also include pictures/videos
 
 ### 6. Comments (2 days)
 * Users can leave comments on annotations
-* Comments can be upvoted/downvoted
+* Comments can be upvoted
 
 ### 7. Upvotes (1 day)
 * Upvoting/downvoting system for annotations/comments
-* Keeps track of total upvotes (can be negative)
+* Keeps track of total upvotes
 
