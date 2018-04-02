@@ -21,7 +21,7 @@ Smartypants is a Genius clone which allows users to break down the hidden meanin
 * User who uploaded may delete the track
 * User who uploaded may edit the lyrics
 
-### 5. Annotations (2 days)
+### 5. Annotations (3 days)
 * Users can add annotation to songs
 * Annotations can be upvoted/commented on
 * Annotations must have text descriptions but may also include pictures/videos
