@@ -30,6 +30,14 @@
     * Lyrics 
     * Annotation sidebar
 
+# Annotation Form 
+    * AnnotationFormContainer 
+        * AnnotationForm
+
+# Comment Form
+    * CommentFormContainer
+        * CommentForm
+
 # Search Screen
 * Search results 
     * top result
