@@ -96,12 +96,21 @@
     },
 
     ui: {
-      errors: {
-        login: ["Incorrect username/password combination"],
-        Annotation: ["Annotation body cannot be blank"],
-        Lyrics: ["Lyrics cannot be blank"],
-        Title: ["Title cannot be blank"]
+    },
+
+    session: {
+      currentUser: {
+        id: 30,
+        username: "stephcurry",
+        img_url: "url.com"
       }
+    },
+
+    errors: {
+      login: ["Incorrect username/password combination"],
+      Annotation: ["Annotation body cannot be blank"],
+      Lyrics: ["Lyrics cannot be blank"],
+      Title: ["Title cannot be blank"]
     }
   }
 }
