@@ -46,7 +46,7 @@
       }
     },
 
-    track_comments: {
+    trackComments: {
       1: {
         id: 1, 
         body: "Great song!",
@@ -62,7 +62,7 @@
       }
     },
 
-    annotation_comments: {
+    annotationComments: {
       1: {
         id: 1,
         body: "They're not actually that deep",
@@ -79,7 +79,7 @@
     },
 
 
-    comment_upvotes: {
+    commentUpvotes: {
       1: {
         id: 1, 
         author_id: 24,
@@ -87,7 +87,7 @@
       }
     },
 
-    annotation_upvotes: {
+    annotationUpvotes: {
       1: {
         id: 1, 
         user_id: 30, 
