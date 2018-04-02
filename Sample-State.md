@@ -99,6 +99,8 @@
       errors: {
         login: ["Incorrect username/password combination"],
         Annotation: ["Annotation body cannot be blank"],
+        Lyrics: ["Lyrics cannot be blank"],
+        Title: ["Title cannot be blank"]
       }
     }
   }
