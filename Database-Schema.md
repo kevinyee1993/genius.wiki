@@ -26,20 +26,21 @@
 # Annotation_tracker
 | column name      | data type | details                      |
 |------------------|-----------|------------------------------|
-| id               | integer   | not null, primary key        |
-| track_id         | integer   | foriegn key, indexed, unique |
-| start_char_index | integer   | not null, unique             |
-| end_char_index   | integer   | not null, unique             |
-| annotation_id    | integer   | foreign key, indexed, unique |
+| `id`               | integer   | not null, primary key        |
+| `start_char_index` | integer   | not null, unique             |
+| `end_char_index`   | integer   | not null, unique             |
+| `annotation_id`    | integer   | foreign key, indexed, unique |
+| `track_id`         | integer   | foreign key, indexed |
 * `track_id` references tracks
 * `annotation_id` references annotations
+
 
 # Annotations 
 
 | column name | data type | details                                           |
 |-------------|-----------|---------------------------------------------------|
 | `id`          | integer   | not null, primary key                             |
-| `body`        | string    | not null                                          |
+| `body`        | text    | not null                                          |
 | `author_id`   | integer   | not null, foreign key, indexed                    |
 | `track_id`    | integer   | foreign key, indexed                              |
 
@@ -50,7 +51,7 @@
 | column name   | data type | details                                                |
 |---------------|-----------|--------------------------------------------------------|
 | `id`            | integer   | not null, primary key                                  |
-| `body`          | string    | not null                                               |
+| `body`          | text    | not null                                               |
 | `track_id`      | integer   | not null, foreign key, indexed                         |
 | `author_id`     | integer   | foreign key, indexed                                   |
 
@@ -61,7 +62,7 @@
 | column name   | data type | details                                                |
 |---------------|-----------|--------------------------------------------------------|
 | `id`            | integer   | not null, primary key                                  |
-| `body`          | string    | not null                                               |
+| `body`          | text    | not null                                               |
 | `annotation_id` | integer   | not null, foreign key, indexed                         |
 | `author_id`     | integer   | foreign key, indexed                                   |
 
@@ -72,18 +73,23 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
+| `upvote_quantity` | integer | not null, inclusion: [-1, 1] |
 | `author_id`   | integer   | foreign key, indexed, unique   |
 | `comment_id`  | integer   | foreign key, indexed           |
 
+
 * `author_id` references user
 * `comment_id` references comment
+* index on `[:comment_id, :author_id]`, unique: true
 
 # Annotation Upvotes
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key  |
-| `user_id`       | integer   | foreign key, indexed, unique   |
+| `upvote_quantity` | integer | not null, inclusion: [-1 , 1] |
+| `user_id`       | integer   | foreign key, indexed   |
 | `annotation_id` | integer   | foreign key, indexed           |
 
 * `author_id` references user
 * `annotation_id` references annotation
+* index on `[:user_id, :annotation_id]`, unique: true
