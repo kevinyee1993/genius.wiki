@@ -21,22 +21,28 @@
 * `DELETE /api/session` - log out
 
 ### annotations
-* `GET /api/annotations` - returns all annotations 
 * `GET /api/annotations/:id` - returns a specific annotation
-* `POST /api/annotations` - adds an annotation to a track
+* `POST /api/tracks/:track_id/annotations` - adds an annotation to a track
 * `PATCH /api/annotations/:id` - updates an annotation
 * `DELETE /api/annotations/:id` - deletes an annotation
 
-### comments
-* `GET /api/comments` - returns all comments
-* `GET /api/comments/:id` - returns a specific comment
-* `POST /api/comments` - adds comment to either a track or an annotation
+### track comments
+* `POST /api/tracks/:track_id/comments` - adds comment to a track
 * `PATCH /api/comments/:id` - updates a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
-### upvotes
-* `POST /api/upvotes` - adds an upvote to a comment or annotation
-* `DELETE /api/upvotes` - removes an upvote
+### annotation comments
+* `POST /api/annotation/:annotation_id/comments` - adds comment to an annotation
+* `PATCH /api/comments/:id` - updates a comment
+* `DELETE /api/comments/:id` - deletes a comment
+
+### annotation_upvotes
+* `POST /api/annotation/:annotation_id/upvotes` - adds an upvote to a comment or annotation
+* `DELETE /api/upvotes/:id` - removes an upvote
+
+### comment_upvotes
+* `POST /api/comments/:comment_id/upvotes` - adds an upvote to a comment or annotation
+* `DELETE /api/upvotes/:id` - removes an upvote
 
 # HTML
 * `GET /StaticPagesController#root`
