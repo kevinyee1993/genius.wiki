@@ -1,6 +1,6 @@
 # General 
 * App
-    * NavBar
+    * `NavBar`
     * Featured Stories
     * Top Songs
     * Video Series
@@ -10,7 +10,7 @@
 
 # Session Form 
 * SessionFormContainer
-    * SessionForm (modal)
+    * `SessionForm` (modal)
 
 
 # User Profile Page
@@ -35,8 +35,8 @@
     * AnnotationForm
 
 # Comment Form
-* CommentFormContainer
-    * CommentForm
+* `CommentFormContainer`
+    * `CommentForm`
 
 # Search Screen
 * Search results 
