@@ -23,6 +23,7 @@
 
 * `author_id` references users
 
+
 # Annotations 
 
 | column name | data type | details                                           |
