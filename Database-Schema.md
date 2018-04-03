@@ -61,8 +61,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `author_id`   | integer   | foreign key           |
-| `comment_id`  | integer   | foreign key           |
+| `author_id`   | integer   | foreign key, indexed, unique   |
+| `comment_id`  | integer   | foreign key, indexed           |
 
 * `author_id` references user
 * `comment_id` references comment
@@ -70,9 +70,9 @@
 # Annotation Upvotes
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| `id`            | integer   | not null, primary key |
-| `user_id`       | integer   | foriegn key           |
-| `annotation_id` | integer   | foreign key           |
+| `id`            | integer   | not null, primary key  |
+| `user_id`       | integer   | foreign key, indexed, unique   |
+| `annotation_id` | integer   | foreign key, indexed           |
 
 * `author_id` references user
 * `annotation_id` references annotation
