@@ -16,6 +16,10 @@
 * `GET /api/users` - user info
 * `POST /api/users` - sign up
 
+### Sessions
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
 ### annotations
 * `GET /api/annotations` - returns all annotations 
 * `GET /api/annotations/:id` - returns a specific annotation
