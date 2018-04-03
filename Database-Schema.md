@@ -23,6 +23,16 @@
 
 * `author_id` references users
 
+# Annotation_tracker
+| column name      | data type | details                      |
+|------------------|-----------|------------------------------|
+| id               | integer   | not null, primary key        |
+| track_id         | integer   | foriegn key, indexed, unique |
+| start_char_index | integer   | not null, unique             |
+| end_char_index   | integer   | not null, unique             |
+| annotation_id    | integer   | foreign key, indexed, unique |
+* `track_id` references tracks
+* `annotation_id` references annotations
 
 # Annotations 
 
