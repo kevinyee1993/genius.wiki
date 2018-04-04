@@ -1,45 +1,32 @@
 # General 
 * App
     * `NavBar`
-    * Featured Stories
-    * Top Songs
-    * Video Series
-    * Footer
-
+    * `MainPage` (all other components are rendered inside here)
+    * `Footer`
 
 
 # Session Form 
-* SessionFormContainer
+* `SessionFormContainer`
     * `SessionForm` (modal)
 
 
 # User Profile Page
-* Main Profile
-     * Background profile picture section
-     * Profile Picture
-     * Contributions section
-     * Footer
+* `ProfileIndexContainer`
+    * `ProfileIndex`
+        * `ProfileIndexItem`
 
-# Lyrics Screen
-* Lyrics page
-    * Header 
-    * Music info section 
-        * Song picture
-        * Song/artist info
-        * Music player
-    * Lyrics 
-    * Annotation sidebar
+# Tracks
+* `TrackIndexContainer`
+    * `SongInfo`
+    * `Lyrics`
+    * `Annotations`
+    * `TrackComments`
+    * `AnnotationComments`
 
 # Annotation Form 
-* AnnotationFormContainer 
-    * AnnotationForm
+* `AnnotationFormContainer` 
+    * `AnnotationForm`
 
 # Comment Form
 * `CommentFormContainer`
     * `CommentForm`
-
-# Search Screen
-* Search results 
-    * top result
-        * song picture and song name
-    * more songs
