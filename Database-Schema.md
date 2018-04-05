@@ -19,6 +19,8 @@
 | `img_url`     | string    | not null                                |
 | `title`       | string    | not null, unique                        |
 | `lyrics`      | text      | not null                                |
+| `album`      | string      |                                 |
+| `artist`      | string      | not null                                |
 | `created_at`  | datetime  | not null                                |
 | `updated_at`  | datetime  | not null                                |
 
