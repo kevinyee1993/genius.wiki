@@ -15,7 +15,8 @@
 | column name | data type | details                                 |
 |-------------|-----------|-----------------------------------------|
 | `id`          | integer   | not null, primary key                   |
-| `author_id`   | integer   | foriegn key, indexed                    |
+| `author_id`   | integer   | foreign key, indexed                    |
+| `img_url`     | string    | not null                                |
 | `title`       | string    | not null, unique                        |
 | `lyrics`      | text      | not null                                |
 | `created_at`  | datetime  | not null                                |
