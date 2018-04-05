@@ -16,7 +16,7 @@
 |-------------|-----------|-----------------------------------------|
 | `id`          | integer   | not null, primary key                   |
 | `author_id`   | integer   | foreign key, indexed                    |
-| `img_url`     | string    | not null                                |
+| `img_url`     | string    |                                |
 | `title`       | string    | not null, unique                        |
 | `lyrics`      | text      | not null                                |
 | `album`      | string      |                                 |
