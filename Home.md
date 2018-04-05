@@ -2,7 +2,7 @@ Welcome to the genius wiki!
 
 # Genius Proposal
 
-Live Version: [Genius Heroku]()
+Live Version: [Genius Heroku](https://convogenius.herokuapp.com/#/)
 
 + [MVP list](https://github.com/kevinyee1993/genius/wiki/MVP-List)
 + [Schema](https://github.com/kevinyee1993/genius/wiki/Database-Schema)
