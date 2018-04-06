@@ -16,11 +16,11 @@
 * `GET /api/users` - user info
 * `POST /api/users` - sign up
 
-### Sessions
+### sessions
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### Tracks
+### tracks
 * `POST /api/tracks` - create a track
 * `GET /api/tracks` - get all tracks
 * `GET /api/track/:track_id` - get a specific track
@@ -32,12 +32,12 @@
 * `PATCH /api/annotations/:id` - updates an annotation
 * `DELETE /api/annotations/:id` - deletes an annotation
 
-### track comments
+### track_comments
 * `POST /api/tracks/:track_id/comments` - adds comment to a track
 * `PATCH /api/comments/:id` - updates a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
-### annotation comments
+### annotation_comments
 * `POST /api/annotation/:annotation_id/comments` - adds comment to an annotation
 * `PATCH /api/comments/:id` - updates a comment
 * `DELETE /api/comments/:id` - deletes a comment
