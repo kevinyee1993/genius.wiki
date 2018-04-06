@@ -2,13 +2,13 @@
 
 * `/login`
 * `/signup`
-* `/users/:userId` - user profile
+* `/users/:user_id` - user profile
 * `/annotations/new` - create an annotation
 * `/annotations/show` - shows a single annotation
-* `/annotations/annotationId/edit` - allows a single annotation to be edited
+* `/annotations/annotation_id/edit` - allows a single annotation to be edited
 * `/comments/new` - create a new comment
 * `/comments/show` - shows a single comment
-* `/comments/:commentId/edit` - allows a single comment to be edited
+* `/comments/:comment_id/edit` - allows a single comment to be edited
 
 
 # API Endpoints
