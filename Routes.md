@@ -2,14 +2,12 @@
 
 * `/login`
 * `/signup`
-* `/users/:user_id` - user profile
+* `/users/:userId` - user profile
 * `/annotations/new` - create an annotation
-* `/annotations/show` - shows a single annotation
-* `/annotations/annotation_id/edit` - allows a single annotation to be edited
-* `/comments/new` - create a new comment
-* `/comments/show` - shows a single comment
-* `/comments/:comment_id/edit` - allows a single comment to be edited
-
+* `/annotations/:annotationId` - shows a single annotation
+* `/annotations/:annotationId/edit` - allows a single annotation to be edited
+* `/tracks` - shows all tracks
+* `/track/:trackId` - shows specific track page
 
 # API Endpoints
 ### users
