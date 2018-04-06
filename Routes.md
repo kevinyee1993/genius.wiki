@@ -20,6 +20,12 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+### Tracks
+* `POST /api/tracks` - create a track
+* `GET /api/tracks` - get all tracks
+* `GET /api/track/:track_id` - get a specific track
+* `PATCH /api/track/:track_id` - updates a track
+
 ### annotations
 * `GET /api/annotations/:id` - returns a specific annotation
 * `POST /api/tracks/:track_id/annotations` - adds an annotation to a track
